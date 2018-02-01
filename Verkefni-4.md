@@ -13,7 +13,7 @@ geymflaug1 = new Geymflaug("SpaceRacer", 10);
 geymflaug2 = new Geymflaug("SpaceRacer", 10);
 geymflaug3 = new Geymflaug("LateRacer", 10);
 
-geymflaug3.name
+geymflaug3.showName();
 
 Geymflaug.prototype.fly = function()
 {
