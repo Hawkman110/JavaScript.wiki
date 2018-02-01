@@ -15,14 +15,14 @@ geymflaug3 = new Geymflaug("LateRacer", 10);
 
 geymflaug3.name
 
-Geymflaug.prototype.fly = function(speed)
+Geymflaug.prototype.fly = function()
 {
-		this.speed = speed;
+		this.speed = speed + 1;
 };
 
 geymflaug4 = new Gaymflaug("SpaceRacer", 10);
 
-gaymflaug4.prototype.damage = function(damage)
+gaymflaug4.prototype.damage = function()
 {
 		thid.damage = damage;
 };
