@@ -17,12 +17,12 @@ geymflaug3.showName();
 
 Geymflaug.prototype.fly = function()
 {
-		this.speed = speed + 1;
+		this.speed = 5 + 1;
 };
 
 geymflaug4 = new Gaymflaug("SpaceRacer", 10);
 
 gaymflaug4.prototype.damage = function()
 {
-		thid.damage = damage;
+		thid.damage = life - 1;
 };
