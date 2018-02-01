@@ -4,7 +4,7 @@ function Geymflaug(name, life)
     this.life = life;
 }
 
-Geymflaug.prototype.ShowName = function()
+Geymflaug.prototype.showName = function()
 {
 		alert("Nafn geymflaugar er " + this.name);
 };
@@ -18,4 +18,11 @@ geymflaug3.name
 Geymflaug.prototype.fly = function(speed)
 {
 		this.speed = speed;
+};
+
+geymflaug4 = new Gaymflaug("SpaceRacer", 10);
+
+gaymflaug4.prototype.damage = function(damage)
+{
+		thid.damage = damage;
 };
