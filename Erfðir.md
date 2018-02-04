@@ -1,0 +1,1 @@
+Erfðir í java script virka þannig að þær copy-a ekki bara sömu gildin of parent-inu heldur er búin til keðja sem að bendir á sömu values og Parentið bendir á.
